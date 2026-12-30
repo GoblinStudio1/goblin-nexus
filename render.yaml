@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: goblin-nexus
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NEXUS_MODE
+        value: demo
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_VERSION
+        value: 24.0.0

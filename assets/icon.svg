@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Goblin Nexus icon"><defs><linearGradient id="surface" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#172824"/><stop offset="1" stop-color="#0A1312"/></linearGradient><linearGradient id="accent" x1="0" x2="1"><stop stop-color="#53E3AC"/><stop offset="1" stop-color="#8AFFC5"/></linearGradient></defs><rect x="14" y="14" width="484" height="484" rx="114" fill="url(#surface)" stroke="#2C5549" stroke-width="4"/><g transform="translate(79 79) scale(3.54)"><g id="nexus-mark">
+<path d="M81 28 53 12 20 31v38l33 19 32-19V52H58" fill="none" stroke="#53E3AC" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M37 64V36l21 24V35" fill="none" stroke="#F4FAF7" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="37" cy="64" r="5" fill="#F4FAF7"/>
+<circle cx="58" cy="35" r="5" fill="#53E3AC"/>
+<circle cx="81" cy="28" r="5" fill="#53E3AC"/>
+</g></g></svg>
